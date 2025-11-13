@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESTHERlarma ENGINEERING COMPANY LIMITED | Electrical Experts</title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f2f3f5;
+      color: #2b2b2b;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(to right, #001f3f, #004080);
+      color: #f0f0f0;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #d0d0d0;
+      font-size: 1em;
+      margin-top: 10px;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: #202833;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      padding: 12px 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    nav a {
+      color: #eaeaea;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s, transform 0.2s;
+    }
+
+    nav a:hover {
+      color: #d4af37;
+      transform: translateY(-2px);
+    }
+
+    /* Section Layout */
+    section {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 30px;
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Headings */
+    h2 {
+      font-size: 1.6em;
+      color: #003366;
+      font-weight: 600;
+      margin-bottom: 15px;
+      border: none;
+      text-decoration: none;
+    }
+
+    /* Services & Projects Layout */
+    .services-list, .projects-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+
+    .service, .project {
+      flex: 1 1 280px;
+      background-color: #f8f9fb;
+      border: 1px solid #dcdcdc;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      transition: all 0.3s;
+    }
+
+    .service:hover, .project:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .service h3, .project h3 {
+      color: #003366;
+      margin-bottom: 10px;
+    }
+
+    /* Form Styles */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 550px;
+      margin-top: 20px;
+    }
+
+    input, textarea, select {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+      transition: border-color 0.3s;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: #003366;
+      outline: none;
+    }
+
+    button {
+      background-color: #003366;
+      color: #fff;
+      padding: 12px;
+      border: none;
+      font-size: 1em;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background-color: #d4af37;
+      color: #002244;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #202833;
+      color: #d0d0d0;
+      margin-top: 50px;
+      font-size: 0.9em;
+    }
+
+    footer p {
+      margin: 5px;
+    }
+
+    /* --------------------------
+       MOBILE RESPONSIVE FIXES
+       -------------------------- */
+    @media (max-width: 768px) {
+      header {
+        padding: 30px 15px;
+      }
+
+      header h1 {
+        font-size: 1.8em;
+      }
+
+      header p {
+        font-size: 0.9em;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        padding: 10px 0;
+      }
+
+      nav a {
+        font-size: 0.95em;
+      }
+
+      section {
+        margin: 20px 10px;
+        padding: 20px;
+      }
+
+      h2 {
+        font-size: 1.4em;
+      }
+
+      .service, .project {
+        flex: 1 1 100%;
+      }
+
+      input, textarea, select {
+        font-size: 0.95em;
+        padding: 10px;
+      }
+
+      button {
+        font-size: 0.95em;
+        padding: 10px;
+      }
+
+      footer {
+        font-size: 0.8em;
+        padding: 15px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.6em;
+      }
+
+      header p {
+        font-size: 0.85em;
+      }
+
+      h2 {
+        font-size: 1.2em;
+      }
+
+      p {
+        font-size: 0.9em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ESTHERlarma ENGINEERING COMPANY LIMITED</h1>
+    <p>Professional Electrical Engineering & Energy Solutions</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#appointment">Book Appointment</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to Estherlarma Engineering</h2>
+    <p>At <strong>Estherlarma Engineering Company Limited</strong>, we pride ourselves on delivering top-tier electrical engineering services tailored to the needs of individuals, businesses, and industries. Our focus is on safe, efficient, and sustainable energy solutions that power progress and reliability.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Founded with a passion for electrical innovation, Esther’s Engineering Company Limited is a Ugandan-based firm specializing in design, installation, and maintenance of electrical systems. We are driven by a commitment to quality workmanship, professionalism, and client satisfaction.</p>
+    <p>Our team of certified engineers and technicians ensures that every project—big or small—meets international safety and performance standards.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Core Services</h2>
+    <div class="services-list">
+      <div class="service">
+        <h3>Electrical Installations</h3>
+        <p>Complete wiring, power distribution, and lighting solutions for residential, commercial, and industrial clients.</p>
+      </div>
+      <div class="service">
+        <h3>Energy Backup Systems</h3>
+        <p>Installation and servicing of generators, inverters, and solar systems for uninterrupted power supply.</p>
+      </div>
+      <div class="service">
+        <h3>Maintenance & Repairs</h3>
+        <p>Preventive maintenance and emergency repair services to keep your systems running efficiently.</p>
+      </div>
+      <div class="service">
+        <h3>Industrial Automation</h3>
+        <p>Custom automation and control systems designed to improve productivity and reliability in manufacturing environments.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Recent Projects</h2>
+    <div class="projects-list">
+      <div class="project">
+        <h3>Larma Complex Power Setup</h3>
+        <p>Full-scale electrical installation for a multi-storey office building in Kampala.</p>
+      </div>
+      <div class="project">
+        <h3>Solar Power System – Health Center</h3>
+        <p>Design and installation of a hybrid solar energy solution for a rural healthcare facility.</p>
+      </div>
+      <div class="project">
+        <h3>Factory Electrical Upgrade</h3>
+        <p>Complete system upgrade and automation for an industrial production plant.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="appointment">
+    <h2>Book an Appointment</h2>
+    <p>Schedule a consultation with our experts to discuss your project needs and get professional assistance.</p>
+    <form action="#" method="post">
+      <input type="text" id="name" name="name" placeholder="Full Name" required>
+      <input type="email" id="email" name="email" placeholder="Email Address" required>
+      <input type="tel" id="phone" name="phone" placeholder="Phone Number (+256...)" required>
+
+      <select id="service" name="service" required>
+        <option value="">Select Service</option>
+        <option>Electrical Installation</option>
+        <option>Power Backup / Solar Setup</option>
+        <option>Maintenance & Repairs</option>
+        <option>Industrial Automation</option>
+        <option>Consultation</option>
+      </select>
+
+      <input type="date" id="date" name="date" required>
+      <textarea id="message" name="message" rows="4" placeholder="Your Message / Project Details"></textarea>
+
+      <button type="submit">Submit Appointment</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> Plot 15, Industrial Area, Mbarara, Uganda</p>
+    <p><strong>Phone:</strong> +256 705329603</p>
+    <p><strong>Email:</strong> info@esthersengineering.com</p>
+    <p><strong>Working Hours:</strong> Monday - Saturday | 8:00 AM - 6:00 PM</p>
+  </section>
+
+  <footer>
+    <p>© 2025 ESTHERlarma ENGINEERING COMPANY LIMITED</p>
+    <p>Reliable. Professional. Innovative Electrical Solutions.</p>
+  </footer>
+
+</body>
+</html>
+
